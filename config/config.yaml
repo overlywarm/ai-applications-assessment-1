@@ -1,0 +1,27 @@
+# Central settings for the IBM HR attrition project.
+# Every script reads from here so paths, seeds and column choices live in one place.
+
+data:
+  raw_path: data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv
+  target: Attrition          # "Yes" = employee left, "No" = stayed
+  positive_label: "Yes"
+
+# Columns removed before modelling, with the reason for each.
+drop_columns:
+  EmployeeCount: constant (always 1)
+  Over18: constant (always "Y")
+  StandardHours: constant (always 80)
+  EmployeeNumber: identifier, no predictive meaning
+
+# Protected or sensitive characteristics, used for the fairness audit.
+sensitive_attributes:
+  - Gender
+  - Age
+  - MaritalStatus
+
+random_seed: 42
+test_size: 0.2
+
+output:
+  figures_dir: reports/figures
+  reports_dir: reports

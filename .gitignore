@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Raw dataset (download it from Kaggle, see README)
+data/raw/*.csv
+
+# Trained model files (rebuilt by scripts/02_train.py)
+models/*.pkl
+
+# Local MLflow store (rebuilt by scripts/05_explain_monitor.py)
+logs/mlflow.db
+logs/mlartifacts/
+mlruns/
+
+# Build outputs (the wheel is a generated release artefact)
+dist/
+build/
+*.egg-info/
