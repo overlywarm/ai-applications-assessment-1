@@ -1,0 +1,32 @@
+# Packaging metadata for the prediction package only.
+# requirements.txt = the full development environment (training, tests).
+# pyproject.toml   = the direct runtime requirements of the installable attrition_risk package.
+# Versions are pinned to the environment that trained the model: scikit-learn cannot reliably
+# load a model saved with a different scikit-learn version.
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attrition-risk"
+version = "0.3.0"
+description = "Employee attrition risk: prediction interface and API"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas==3.0.5",
+    "scikit-learn==1.9.1",
+    "mlflow==3.18.0",
+    "skops==0.16.0",
+    "fastapi==0.165.0",
+    "uvicorn[standard]==0.54.0",
+    "httpx==0.28.1",
+    "pydantic==2.13.5",
+]
+
+[project.scripts]
+attrition-api = "attrition_risk.api:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["attrition_risk*"]
