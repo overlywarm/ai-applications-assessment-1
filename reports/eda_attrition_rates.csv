@@ -1,0 +1,33 @@
+feature,value,rate,n
+OverTime,Yes,0.305,416
+OverTime,No,0.104,1054
+BusinessTravel,Travel_Frequently,0.249,277
+BusinessTravel,Travel_Rarely,0.15,1043
+BusinessTravel,Non-Travel,0.08,150
+Department,Sales,0.206,446
+Department,Human Resources,0.19,63
+Department,Research & Development,0.138,961
+JobRole,Sales Representative,0.398,83
+JobRole,Laboratory Technician,0.239,259
+JobRole,Human Resources,0.231,52
+JobRole,Sales Executive,0.175,326
+JobRole,Research Scientist,0.161,292
+JobRole,Manufacturing Director,0.069,145
+JobRole,Healthcare Representative,0.069,131
+JobRole,Manager,0.049,102
+JobRole,Research Director,0.025,80
+MaritalStatus,Single,0.255,470
+MaritalStatus,Married,0.125,673
+MaritalStatus,Divorced,0.101,327
+Gender,Male,0.17,882
+Gender,Female,0.148,588
+EducationField,Human Resources,0.259,27
+EducationField,Technical Degree,0.242,132
+EducationField,Marketing,0.22,159
+EducationField,Life Sciences,0.147,606
+EducationField,Medical,0.136,464
+EducationField,Other,0.134,82
+Age band,18-29,0.279,326
+Age band,30-39,0.143,622
+Age band,40-49,0.097,349
+Age band,50-60,0.133,173
