@@ -1,0 +1,71 @@
+# Training configuration: settings live here, not in code.
+# Change a value here and re-run scripts/02_train.py; a new row is appended to the log.
+
+data:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5            # stratified k-fold on the training set only
+
+features:
+  # Nominal text columns -> one-hot encoded (no natural order between categories).
+  categorical: [BusinessTravel, Department, EducationField, Gender, JobRole, MaritalStatus, OverTime]
+  # Everything else (numeric, including 1-4 / 1-5 survey scales, which already have a genuine order)
+  # is standardised. Columns in config.yaml drop_columns are removed before this point.
+  drop_columns: []       # extra columns to exclude for a specific experiment
+
+# Metric used to pick the candidate that goes forward (PR-AUC: the best fit for a rare positive class).
+selection_metric: pr_auc
+
+models:
+  # No-skill reference: start with a simple baseline before adding complexity.
+  # Always predicts the training-set attrition rate, so it never flags anyone.
+  - name: dummy
+    params:
+      strategy: prior
+
+  - name: logistic_regression
+    params:
+      C: 1.0
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: random_forest
+    params:
+      n_estimators: 300
+      max_depth: 10
+      min_samples_leaf: 5
+      class_weight: balanced
+      random_state: 42
+      n_jobs: -1
+
+# Small grid searches, scored by PR-AUC with the same stratified folds.
+tuning:
+  logistic_regression:
+    C: [0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+  random_forest:
+    max_depth: [4, 6, 8, 10, null]
+    min_samples_leaf: [1, 5, 10]
+
+# Variant run with the sensitive attributes removed, on the tuned settings of each model.
+# select_only_variant: true  -> the selected model must come from these variant runs.
+# Set to true on 2026-11-25 after the fairness audit (docs/fairness_audit.md) recommended
+# option (b): remove Gender, Age and MaritalStatus as model inputs. The full-feature runs are
+# still trained and logged as the audited comparison. Keeping or removing these columns is an
+# ethics decision, so it is made here as policy, not by the selection metric.
+sensitive_variant:
+  name: no_sensitive
+  drop: [Gender, Age, MaritalStatus]
+  select_only_variant: true
+
+# Decision threshold. 0.5 is the default; an alternative is chosen from out-of-fold
+# predictions on the TRAINING set (never the test set) by maximising F1.
+# The final threshold is a business decision.
+threshold:
+  default: 0.5
+  search: [0.20, 0.80, 0.005]   # start, stop, step
+
+output:
+  models_dir: models
+  log_file: logs/experiments.csv
+  figures_dir: reports/figures

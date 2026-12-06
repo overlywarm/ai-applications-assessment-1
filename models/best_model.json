@@ -1,0 +1,12 @@
+{
+  "run_name": "logistic_regression_tuned_no_sensitive",
+  "selected_on": "cv_pr_auc_mean",
+  "score": 0.6137,
+  "default_threshold": 0.5,
+  "oof_f1_threshold": 0.7,
+  "dropped_columns": [
+    "Gender",
+    "Age",
+    "MaritalStatus"
+  ]
+}
