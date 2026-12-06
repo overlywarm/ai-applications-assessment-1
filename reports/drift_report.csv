@@ -1,0 +1,31 @@
+feature,method,statistic,p_value,drift_detected,model_input,note
+YearsSinceLastPromotion,KS,0.20748299319727892,4.234086416350594e-28,True,True,
+OverTime,share change + chi-squared,0.15578231292517009,2.0296546111473457e-18,True,True,biggest change: No -15.6%
+DistanceFromHome,KS,0.12380952380952381,3.112613420856832e-10,True,True,
+JobSatisfaction,KS,0.08435374149659869,5.68219908311523e-05,False,True,
+MonthlyIncome,KS,0.030612244897959218,0.49644896004403005,False,True,
+MonthlyRate,KS,0.0,1.0,False,True,
+YearsInCurrentRole,KS,0.0,1.0,False,True,
+YearsAtCompany,KS,0.0,1.0,False,True,
+WorkLifeBalance,KS,0.0,1.0,False,True,
+TrainingTimesLastYear,KS,0.0,1.0,False,True,
+TotalWorkingYears,KS,0.0,1.0,False,True,
+StockOptionLevel,KS,0.0,1.0,False,True,
+RelationshipSatisfaction,KS,0.0,1.0,False,True,
+PerformanceRating,KS,0.0,1.0,False,True,
+PercentSalaryHike,KS,0.0,1.0,False,True,
+NumCompaniesWorked,KS,0.0,1.0,False,True,
+Age,KS,0.0,1.0,False,False,
+BusinessTravel,share change + chi-squared,0.0,1.0,False,True,biggest change: Travel_Rarely +0.0%
+MaritalStatus,share change + chi-squared,0.0,1.0,False,False,biggest change: Married +0.0%
+JobRole,share change + chi-squared,0.0,1.0,False,True,biggest change: Sales Executive +0.0%
+JobLevel,KS,0.0,1.0,False,True,
+JobInvolvement,KS,0.0,1.0,False,True,
+HourlyRate,KS,0.0,1.0,False,True,
+Gender,share change + chi-squared,0.0,1.0,False,False,biggest change: Male +0.0%
+EnvironmentSatisfaction,KS,0.0,1.0,False,True,
+EducationField,share change + chi-squared,0.0,1.0,False,True,biggest change: Life Sciences +0.0%
+Education,KS,0.0,1.0,False,True,
+Department,share change + chi-squared,0.0,1.0,False,True,biggest change: Research & Development +0.0%
+DailyRate,KS,0.0,1.0,False,True,
+YearsWithCurrManager,KS,0.0,1.0,False,True,

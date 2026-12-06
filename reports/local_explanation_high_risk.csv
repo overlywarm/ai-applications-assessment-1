@@ -1,0 +1,9 @@
+feature,case_value,shap_value
+OverTime,Yes,0.11852457504231562
+TotalWorkingYears,3,0.0795741567031815
+EnvironmentSatisfaction,1,0.06373577640446107
+JobRole,Sales Representative,0.05910039812524895
+BusinessTravel,Travel_Frequently,0.05805647084898233
+StockOptionLevel,0,0.05255936449756501
+Department,Sales,0.050385785994861855
+JobInvolvement,2,0.042215603853678806

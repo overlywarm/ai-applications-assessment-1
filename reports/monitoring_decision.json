@@ -1,0 +1,13 @@
+{
+  "result": "RETRAINING_REQUIRED",
+  "drifted_features": [
+    "YearsSinceLastPromotion",
+    "OverTime",
+    "DistanceFromHome"
+  ],
+  "threshold": 0.1,
+  "trigger_min_drifted": 2,
+  "reason": "3 model input columns exceeded the drift threshold of 0.1 (YearsSinceLastPromotion, OverTime, DistanceFromHome). The trigger requires at least 2.",
+  "labelled_data_ready": false,
+  "next_step": "Investigate the drifted columns with HR. Retraining waits for labelled outcomes (who actually left); any retrained model is registered as a challenger and must pass evaluation, the fairness audit and human review before replacing the approved model."
+}

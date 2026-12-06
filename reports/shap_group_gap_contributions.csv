@@ -1,0 +1,13 @@
+comparison,mean_score_first,mean_score_second,score_gap,feature,contribution,share_of_gap
+18-29 vs 50-60,0.453,0.263,0.191,TotalWorkingYears,0.173,0.91
+18-29 vs 50-60,0.453,0.263,0.191,YearsSinceLastPromotion,-0.048,-0.25
+18-29 vs 50-60,0.453,0.263,0.191,MonthlyIncome,0.045,0.24
+18-29 vs 50-60,0.453,0.263,0.191,NumCompaniesWorked,-0.037,-0.19
+Single vs Married,0.448,0.342,0.107,StockOptionLevel,0.082,0.77
+Single vs Married,0.448,0.342,0.107,TotalWorkingYears,0.03,0.28
+Single vs Married,0.448,0.342,0.107,YearsSinceLastPromotion,-0.019,-0.18
+Single vs Married,0.448,0.342,0.107,OverTime,0.015,0.14
+Female vs Male,0.375,0.354,0.021,YearsWithCurrManager,0.01,0.5
+Female vs Male,0.375,0.354,0.021,TotalWorkingYears,0.01,0.49
+Female vs Male,0.375,0.354,0.021,OverTime,0.009,0.41
+Female vs Male,0.375,0.354,0.021,RelationshipSatisfaction,-0.007,-0.35

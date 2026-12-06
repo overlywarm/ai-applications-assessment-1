@@ -1,0 +1,9 @@
+feature,case_value,shap_value
+TotalWorkingYears,29,-0.12761178608312
+OverTime,No,-0.05182580732701913
+StockOptionLevel,2,-0.04940608041050967
+DailyRate,1490,-0.031761441598017665
+JobRole,Healthcare Representative,-0.030542348623086992
+YearsWithCurrManager,7,-0.02985053763443143
+YearsSinceLastPromotion,0,-0.023791322398078855
+Department,Research & Development,-0.02214652333314094
