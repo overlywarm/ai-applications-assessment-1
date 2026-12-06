@@ -1,0 +1,10 @@
+measure,value
+single /predict calls timed,30.0
+median latency ms,7.9
+p95 latency ms,12.9
+max latency ms,13.9
+loop of single requests: employees,200.0
+loop of single requests: total s,1.17
+loop of single requests: ms per employee,5.8
+loop extrapolated to the workforce: s,8.6
+"loop extrapolated to 50,000: min",4.9
