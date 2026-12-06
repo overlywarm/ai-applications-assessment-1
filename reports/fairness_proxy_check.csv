@@ -1,0 +1,5 @@
+sensitive_attribute,cv_roc_auc_from_other_features
+Age 18-29 vs older,0.861
+Age under 35 vs 35+,0.834
+Gender (male vs female),0.507
+Single vs married/divorced,0.937
