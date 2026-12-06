@@ -1,0 +1,9 @@
+check,value
+scaler means equal training-set means,True
+scaler means equal full-dataset means,False
+rows shared by train and test,0
+CV ROC-AUC with shuffled labels,0.51
+CV ROC-AUC with real labels,0.829
+single-column CV ROC-AUC: JobRole,0.69
+single-column CV ROC-AUC: TotalWorkingYears,0.663
+single-column CV ROC-AUC: YearsAtCompany,0.659
