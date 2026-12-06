@@ -1,0 +1,2 @@
+IMAGE                 STATUS         PORTS
+attrition-api:0.3.0   Up 8 seconds   127.0.0.1:8001->8000/tcp

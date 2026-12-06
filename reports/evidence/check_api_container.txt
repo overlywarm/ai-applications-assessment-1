@@ -1,0 +1,27 @@
+health: 200 {'status': 'ok'}
+model info: 200 {
+  "model_name": "EmployeeAttritionModel (logistic regression, no sensitive inputs)",
+  "model_version": "unassigned",
+  "service_version": "0.3.0",
+  "threshold": 0.5,
+  "intended_use": "Decision support only: a flag prompts a supportive conversation led by a named HR reviewer, who decides and can disregard it.",
+  "out_of_scope": [
+    "pay, promotion, performance, training, redundancy, dismissal or recruitment decisions",
+    "any automated action on an employee"
+  ],
+  "known_limitations": [
+    "misses most leavers aged 50 and over: no flag is not evidence of staying",
+    "risk_score is not a calibrated probability",
+    "trained on fictional IBM data; re-validate and re-audit on real data before use"
+  ],
+  "inputs_excluded": [
+    "Age",
+    "Gender",
+    "MaritalStatus"
+  ]
+}
+prediction: 200 {'flagged': 0, 'risk_band': 'Not flagged', 'risk_score': 0.10496051234821414, 'threshold': 0.5}
+invalid request (missing OverTime): 422
+request containing Age: 422
+batch: 200 2 results; peak bytes 95502
+API checks passed.

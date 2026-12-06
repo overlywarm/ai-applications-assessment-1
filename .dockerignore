@@ -1,0 +1,4 @@
+# Only the wheel and the model are needed in the image.
+*
+!dist/attrition_risk-0.3.0-py3-none-any.whl
+!models/best_model.pkl
